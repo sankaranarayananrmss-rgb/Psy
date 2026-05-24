@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Time To Physio Center | Dr. Y. Sumithra PT – Koundampalayam, Coimbatore</title>
+<meta name="description" content="Time To Physio Center – Expert physiotherapy in Koundampalayam, Coimbatore. Dr. Y. Sumithra PT, Consultant Manipulative Physiotherapist. Dry Needling, KIASTM, Back Pain, Neck Pain & Joint Pain Therapy. Home Visits Available.">
+<meta name="keywords" content="physiotherapy Coimbatore, physiotherapist Koundampalayam, dry needling Coimbatore, back pain treatment, neck pain physiotherapy, KIASTM, Time To Physio, Dr Sumithra PT">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --teal: #0d9488;
+    --teal-dark: #0f766e;
+    --teal-deep: #134e4a;
+    --teal-light: #ccfbf1;
+    --teal-pale: #f0fdfa;
+    --blue: #1d4ed8;
+    --blue-light: #eff6ff;
+    --accent: #06b6d4;
+    --accent-light: #e0f7fa;
+    --green: #22c55e;
+    --white: #ffffff;
+    --off-white: #f8fffe;
+    --gray: #64748b;
+    --gray-light: #f1f5f9;
+    --dark: #0f2027;
+    --text: #1e3a3a;
+    --border: #b2dfdb;
+    --shadow: 0 4px 28px rgba(13,148,136,0.10);
+    --shadow-card: 0 8px 40px rgba(13,148,136,0.14);
+    --radius: 18px;
+    --radius-sm: 10px;
+    --t: all 0.32s cubic-bezier(.4,0,.2,1);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Nunito', sans-serif; color: var(--text); background: var(--white); overflow-x: hidden; }
+  h1,h2,h3,h4,h5 { font-family: 'Cormorant Garamond', serif; }
+  a { text-decoration: none; color: inherit; }
+
+  /* ===== TOPBAR ===== */
+  .topbar {
+    background: var(--teal-deep); color: rgba(255,255,255,0.85);
+    padding: 8px 0; font-size: 13px;
+  }
+  .topbar-inner {
+    max-width: 1200px; margin: 0 auto; padding: 0 28px;
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  }
+  .topbar a { color: #7fffd4; font-weight: 600; }
+  .topbar-right { display: flex; gap: 24px; align-items: center; }
+
+  /* ===== NAVBAR ===== */
+  .navbar {
+    position: sticky; top: 0; z-index: 1000;
+    background: rgba(255,255,255,0.97); backdrop-filter: blur(16px);
+    box-shadow: 0 2px 20px rgba(13,148,136,0.10); border-bottom: 2px solid var(--teal-light);
+  }
+  .nav-inner {
+    max-width: 1200px; margin: 0 auto; padding: 0 28px;
+    display: flex; align-items: center; justify-content: space-between; height: 68px;
+  }
+  .nav-logo { display: flex; align-items: center; gap: 12px; }
+  .logo-icon {
+    width: 46px; height: 46px; border-radius: 14px;
+    background: linear-gradient(135deg, var(--teal), var(--accent));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; box-shadow: 0 4px 14px rgba(13,148,136,0.3);
+  }
+  .logo-text strong { display: block; font-family: 'Cormorant Garamond',serif; font-size: 20px; color: var(--teal-deep); line-height: 1.1; }
+  .logo-text span { font-size: 10px; color: var(--gray); letter-spacing: 2px; text-transform: uppercase; }
+  .nav-links { display: flex; gap: 4px; align-items: center; }
+  .nav-links a { padding: 8px 15px; border-radius: 8px; font-size: 14px; font-weight: 600; color: var(--text); transition: var(--t); }
+  .nav-links a:hover { background: var(--teal-light); color: var(--teal-dark); }
+  .nav-call {
+    background: var(--teal); color: white; padding: 10px 22px; border-radius: 10px;
+    font-weight: 700; font-size: 14px; transition: var(--t); display: flex; align-items: center; gap: 7px;
+  }
+  .nav-call:hover { background: var(--teal-dark); transform: translateY(-1px); box-shadow: 0 6px 20px rgba(13,148,136,0.3); }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 5px; }
+  .hamburger span { display: block; width: 24px; height: 2.5px; background: var(--teal-dark); border-radius: 3px; transition: var(--t); }
+  .mobile-menu {
+    display: none; position: absolute; top: 68px; left: 0; right: 0;
+    background: white; box-shadow: 0 8px 32px rgba(0,0,0,0.10); padding: 16px;
+    flex-direction: column; gap: 4px; z-index: 999;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { padding: 12px 16px; border-radius: 10px; font-size: 15px; font-weight: 600; color: var(--text); transition: var(--t); }
+  .mobile-menu a:hover { background: var(--teal-light); color: var(--teal-dark); }
+
+  /* ===== HERO ===== */
+  .hero {
+    min-height: 100vh;
+    background: linear-gradient(145deg, #0f2027 0%, #134e4a 40%, #0d9488 80%, #06b6d4 100%);
+    display: flex; align-items: center; position: relative; overflow: hidden; padding-top: 0;
+  }
+  .hero-orb {
+    position: absolute; border-radius: 50%; filter: blur(70px); opacity: 0.18;
+    animation: orbDrift 12s ease-in-out infinite alternate;
+  }
+  .hero-orb-1 { width: 600px; height: 600px; background: #7fffd4; top: -150px; right: -100px; }
+  .hero-orb-2 { width: 400px; height: 400px; background: #06b6d4; bottom: -100px; left: -80px; animation-delay: -6s; }
+  @keyframes orbDrift { 0%{transform:translate(0,0) scale(1)} 100%{transform:translate(30px,40px) scale(1.08)} }
+
+  /* Wavy SVG bottom */
+  .hero-wave {
+    position: absolute; bottom: -2px; left: 0; right: 0; line-height: 0;
+  }
+
+  .hero-inner {
+    max-width: 1200px; margin: 0 auto; padding: 80px 28px 140px;
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: center;
+    position: relative; z-index: 1; width: 100%;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(127,255,212,0.35);
+    border-radius: 50px; padding: 7px 18px; margin-bottom: 24px;
+    font-size: 12px; color: #a7f3d0; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 700;
+    backdrop-filter: blur(10px);
+  }
+  .hero-badge::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #7fffd4; animation: blink 1.6s ease-in-out infinite; flex-shrink: 0; }
+  @keyframes blink { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.3;transform:scale(0.8)} }
+  .hero-content h1 { font-size: clamp(38px,5.5vw,70px); font-weight: 700; color: white; line-height: 1.08; margin-bottom: 12px; }
+  .hero-content h1 em { font-style: normal; color: #7fffd4; display: block; }
+  .hero-subtitle { font-size: 17px; color: rgba(255,255,255,0.78); line-height: 1.72; margin-bottom: 36px; max-width: 500px; font-weight: 400; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+  .cta-main {
+    background: white; color: var(--teal-dark); padding: 14px 30px; border-radius: 12px;
+    font-weight: 800; font-size: 15px; border: none; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 9px; transition: var(--t);
+    box-shadow: 0 8px 28px rgba(0,0,0,0.2);
+  }
+  .cta-main:hover { transform: translateY(-3px); box-shadow: 0 14px 36px rgba(0,0,0,0.25); }
+  .cta-wa {
+    background: #25d366; color: white; padding: 14px 30px; border-radius: 12px;
+    font-weight: 700; font-size: 15px; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 9px; transition: var(--t);
+    box-shadow: 0 8px 28px rgba(37,211,102,0.35);
+  }
+  .cta-wa:hover { transform: translateY(-3px); box-shadow: 0 14px 36px rgba(37,211,102,0.45); }
+  .cta-ghost {
+    background: transparent; color: white; padding: 14px 30px; border-radius: 12px;
+    font-weight: 700; font-size: 15px; cursor: pointer;
+    border: 2px solid rgba(255,255,255,0.45);
+    display: inline-flex; align-items: center; gap: 9px; transition: var(--t);
+  }
+  .cta-ghost:hover { background: rgba(255,255,255,0.1); border-color: white; }
+  .hero-features { display: flex; gap: 20px; flex-wrap: wrap; }
+  .hf-item { display: flex; align-items: center; gap: 8px; font-size: 13px; color: rgba(255,255,255,0.82); font-weight: 600; }
+  .hf-item span { width: 20px; height: 20px; border-radius: 50%; background: rgba(127,255,212,0.25); border: 1px solid rgba(127,255,212,0.5); display: flex; align-items: center; justify-content: center; font-size: 11px; }
+
+  /* Hero Doctor Card */
+  .hero-card {
+    background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 24px; padding: 36px 28px; backdrop-filter: blur(20px);
+    box-shadow: 0 32px 80px rgba(0,0,0,0.2); position: relative;
+  }
+  .doctor-avatar-wrap {
+    width: 110px; height: 110px; border-radius: 50%; margin: 0 auto 20px;
+    background: linear-gradient(135deg, rgba(127,255,212,0.3), rgba(6,182,212,0.2));
+    border: 3px solid rgba(127,255,212,0.5);
+    display: flex; align-items: center; justify-content: center; font-size: 54px;
+    box-shadow: 0 0 0 8px rgba(127,255,212,0.1);
+  }
+  .hero-card h3 { font-size: 26px; color: white; text-align: center; margin-bottom: 6px; }
+  .hero-card .doc-title { font-size: 12px; color: #a7f3d0; text-align: center; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; font-family: 'Nunito',sans-serif; }
+  .hero-card .doc-spec { font-size: 12px; color: rgba(255,255,255,0.6); text-align: center; font-weight: 500; font-family: 'Nunito',sans-serif; margin-bottom: 24px; }
+  .card-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .card-stat { background: rgba(255,255,255,0.1); border-radius: 12px; padding: 14px; text-align: center; }
+  .card-stat strong { display: block; font-family: 'Cormorant Garamond',serif; font-size: 28px; color: #7fffd4; font-weight: 700; }
+  .card-stat span { font-size: 11px; color: rgba(255,255,255,0.65); }
+  .card-badge {
+    position: absolute; top: -14px; right: 24px;
+    background: white; border-radius: 10px; padding: 8px 16px;
+    font-size: 12px; font-weight: 700; color: var(--teal-dark);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15); display: flex; align-items: center; gap: 6px;
+  }
+  .card-badge::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; }
+
+  /* ===== SECTION UTILS ===== */
+  .section { padding: 88px 0; }
+  .section-alt { background: var(--teal-pale); }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+  .section-eyebrow { font-size: 11px; font-weight: 800; letter-spacing: 3px; text-transform: uppercase; color: var(--teal); display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .section-eyebrow::after { content: ''; flex: 1; max-width: 40px; height: 2px; background: var(--teal); }
+  .section-title { font-size: clamp(28px,4vw,48px); font-weight: 700; color: var(--dark); line-height: 1.15; margin-bottom: 16px; }
+  .section-sub { font-size: 16px; color: var(--gray); line-height: 1.72; max-width: 580px; }
+  .section-hdr { margin-bottom: 56px; }
+  .section-hdr.center { text-align: center; }
+  .section-hdr.center .section-eyebrow { justify-content: center; }
+  .section-hdr.center .section-eyebrow::after { display: none; }
+  .section-hdr.center .section-sub { margin: 0 auto; }
+
+  /* ===== ABOUT DOCTOR ===== */
+  .about-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 72px; align-items: center; }
+  .about-visual { position: relative; }
+  .doc-photo {
+    width: 100%; aspect-ratio: 3/4; border-radius: 24px; overflow: hidden;
+    background: linear-gradient(160deg, var(--teal-light) 0%, #b2f5ea 50%, var(--accent-light) 100%);
+    display: flex; align-items: flex-end; justify-content: center;
+    box-shadow: var(--shadow-card); position: relative;
+  }
+  .doc-photo-emoji { font-size: 140px; line-height: 1; }
+  .doc-photo-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to bottom, transparent 50%, rgba(13,148,136,0.15));
+  }
+  .about-float {
+    position: absolute; background: white; border-radius: 16px; padding: 16px 20px;
+    box-shadow: var(--shadow-card); border: 1px solid var(--border);
+  }
+  .af-top { top: 24px; right: -24px; }
+  .af-bottom { bottom: 32px; left: -24px; }
+  .about-float strong { display: block; font-family: 'Cormorant Garamond',serif; font-size: 26px; color: var(--teal-dark); }
+  .about-float span { font-size: 11px; color: var(--gray); font-weight: 600; }
+  .about-float .af-icon { font-size: 28px; margin-bottom: 4px; }
+  .about-content .section-title { margin-bottom: 10px; }
+  .about-content .name-line { font-size: 18px; color: var(--teal); font-weight: 700; margin-bottom: 6px; font-family: 'Nunito',sans-serif; }
+  .about-content .title-line { font-size: 13px; color: var(--gray); font-weight: 600; margin-bottom: 24px; line-height: 1.5; }
+  .about-content p { font-size: 15px; color: var(--gray); line-height: 1.8; margin-bottom: 20px; }
+  .cert-grid { display: flex; flex-direction: column; gap: 14px; margin: 28px 0; }
+  .cert-item { display: flex; align-items: center; gap: 14px; }
+  .cert-icon { width: 42px; height: 42px; border-radius: 10px; background: var(--teal-light); display: flex; align-items: center; justify-content: center; font-size: 19px; flex-shrink: 0; }
+  .cert-text strong { font-size: 14px; color: var(--dark); font-weight: 700; display: block; }
+  .cert-text span { font-size: 12px; color: var(--gray); }
+
+  /* ===== SERVICES ===== */
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px,1fr)); gap: 22px; }
+  .srv-card {
+    background: white; border-radius: var(--radius); padding: 30px 24px;
+    border: 1.5px solid var(--border); box-shadow: var(--shadow); transition: var(--t);
+    position: relative; overflow: hidden;
+  }
+  .srv-card::after {
+    content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, var(--teal), var(--accent));
+    transform: scaleX(0); transform-origin: left; transition: var(--t);
+  }
+  .srv-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-card); border-color: var(--teal); }
+  .srv-card:hover::after { transform: scaleX(1); }
+  .srv-icon { font-size: 38px; margin-bottom: 16px; display: block; }
+  .srv-card h3 { font-size: 19px; margin-bottom: 8px; color: var(--dark); }
+  .srv-card p { font-size: 13px; color: var(--gray); line-height: 1.65; }
+  .srv-tag { margin-top: 14px; display: inline-block; font-size: 11px; font-weight: 700; padding: 4px 12px; border-radius: 50px; background: var(--teal-light); color: var(--teal-dark); }
+
+  /* ===== HOURS ===== */
+  .hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: start; }
+  .hours-card {
+    background: white; border-radius: 20px; padding: 36px; box-shadow: var(--shadow-card);
+    border: 1.5px solid var(--border);
+  }
+  .hours-card h3 { font-size: 24px; color: var(--dark); margin-bottom: 24px; }
+  .time-slot {
+    display: flex; align-items: center; gap: 16px; padding: 16px 0;
+    border-bottom: 1px solid var(--gray-light);
+  }
+  .time-slot:last-child { border-bottom: none; }
+  .slot-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+  .slot-morning { background: #fef9c3; }
+  .slot-evening { background: #e0e7ff; }
+  .slot-text strong { display: block; font-size: 15px; color: var(--dark); font-weight: 700; }
+  .slot-text span { font-size: 13px; color: var(--teal); font-weight: 600; }
+  .home-visit-card {
+    background: linear-gradient(135deg, var(--teal), var(--accent));
+    border-radius: 20px; padding: 36px; color: white; box-shadow: 0 12px 40px rgba(13,148,136,0.3);
+  }
+  .home-visit-card h3 { font-size: 28px; color: white; margin-bottom: 12px; }
+  .home-visit-card p { font-size: 15px; color: rgba(255,255,255,0.85); line-height: 1.7; margin-bottom: 28px; }
+  .hv-features { display: flex; flex-direction: column; gap: 12px; }
+  .hv-feat { display: flex; align-items: center; gap: 10px; font-size: 14px; color: rgba(255,255,255,0.9); font-weight: 600; }
+  .hv-feat::before { content: '✓'; width: 22px; height: 22px; border-radius: 50%; background: rgba(255,255,255,0.2); display: flex; align-items: center; justify-content: center; font-size: 12px; flex-shrink: 0; }
+
+  /* ===== TESTIMONIALS ===== */
+  .testi-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px,1fr)); gap: 24px; }
+  .testi-card {
+    background: white; border-radius: var(--radius); padding: 32px;
+    box-shadow: var(--shadow); border: 1.5px solid var(--border); position: relative;
+  }
+  .testi-quote { font-size: 56px; color: var(--teal-light); font-family: serif; line-height: 0.5; margin-bottom: 20px; display: block; }
+  .testi-text { font-size: 15px; color: var(--gray); line-height: 1.75; font-style: italic; margin-bottom: 22px; }
+  .testi-author { display: flex; align-items: center; gap: 12px; }
+  .author-ava { width: 44px; height: 44px; border-radius: 50%; background: var(--teal-light); display: flex; align-items: center; justify-content: center; font-size: 20px; }
+  .author-info strong { font-size: 14px; color: var(--dark); display: block; font-weight: 700; }
+  .author-info span { font-size: 12px; color: var(--gray); }
+  .stars { color: #f59e0b; font-size: 15px; margin-bottom: 6px; letter-spacing: 1px; }
+  .testi-badge { position: absolute; top: 20px; right: 20px; font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 50px; background: var(--teal-light); color: var(--teal-dark); }
+
+  /* ===== APPOINTMENT ===== */
+  .appt-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: 64px; align-items: start; }
+  .appt-info h2 { margin-bottom: 14px; }
+  .appt-info p { font-size: 15px; color: var(--gray); line-height: 1.78; margin-bottom: 28px; }
+  .appt-perks { display: flex; flex-direction: column; gap: 18px; }
+  .perk { display: flex; align-items: center; gap: 14px; }
+  .perk-icon { width: 46px; height: 46px; border-radius: 12px; background: white; box-shadow: var(--shadow); display: flex; align-items: center; justify-content: center; font-size: 21px; flex-shrink: 0; }
+  .perk-text strong { font-size: 14px; color: var(--dark); display: block; font-weight: 700; }
+  .perk-text span { font-size: 12px; color: var(--gray); }
+  .appt-form { background: white; border-radius: 22px; padding: 40px; box-shadow: var(--shadow-card); border: 1.5px solid var(--border); }
+  .appt-form h3 { font-size: 26px; margin-bottom: 28px; color: var(--dark); }
+  .fg { display: flex; flex-direction: column; gap: 6px; margin-bottom: 18px; }
+  .fg label { font-size: 13px; font-weight: 700; color: var(--text); }
+  .fg input, .fg select, .fg textarea {
+    padding: 13px 16px; border: 2px solid var(--border); border-radius: 10px;
+    font-family: 'Nunito',sans-serif; font-size: 14px; color: var(--text);
+    transition: var(--t); background: var(--teal-pale); width: 100%;
+  }
+  .fg input:focus, .fg select:focus, .fg textarea:focus {
+    outline: none; border-color: var(--teal); background: white;
+    box-shadow: 0 0 0 4px rgba(13,148,136,0.09);
+  }
+  .fg textarea { resize: none; height: 88px; }
+  .fg-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .submit-btn {
+    width: 100%; padding: 15px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--teal), var(--teal-dark));
+    color: white; font-weight: 800; font-size: 16px; border: none; cursor: pointer;
+    transition: var(--t); margin-top: 6px; font-family: 'Nunito',sans-serif;
+    letter-spacing: 0.5px;
+  }
+  .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(13,148,136,0.38); }
+
+  /* ===== CONTACT ===== */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .contact-info h2 { margin-bottom: 14px; }
+  .contact-info p { font-size: 15px; color: var(--gray); line-height: 1.78; margin-bottom: 32px; }
+  .contact-items { display: flex; flex-direction: column; gap: 20px; margin-bottom: 32px; }
+  .ci { display: flex; align-items: flex-start; gap: 14px; }
+  .ci-icon { width: 44px; height: 44px; border-radius: 10px; background: var(--teal-light); color: var(--teal-dark); display: flex; align-items: center; justify-content: center; font-size: 19px; flex-shrink: 0; margin-top: 2px; }
+  .ci-text strong { display: block; font-size: 13px; font-weight: 800; color: var(--dark); margin-bottom: 3px; }
+  .ci-text span { font-size: 13px; color: var(--gray); line-height: 1.5; }
+  .contact-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn-call {
+    background: var(--teal); color: white; padding: 13px 24px; border-radius: 10px;
+    font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; gap: 8px;
+    transition: var(--t); border: none; cursor: pointer;
+  }
+  .btn-call:hover { background: var(--teal-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(13,148,136,0.3); }
+  .btn-wa {
+    background: #25d366; color: white; padding: 13px 24px; border-radius: 10px;
+    font-weight: 700; font-size: 14px; display: inline-flex; align-items: center; gap: 8px;
+    transition: var(--t); border: none; cursor: pointer;
+  }
+  .btn-wa:hover { background: #1ebe5c; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
+  .map-wrap {
+    border-radius: 20px; overflow: hidden; aspect-ratio: 4/3;
+    box-shadow: var(--shadow-card); border: 2px solid var(--border);
+    background: var(--teal-light); display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .map-inner { text-align: center; }
+  .map-inner .map-pin { font-size: 56px; display: block; margin-bottom: 10px; }
+  .map-inner p { font-size: 14px; color: var(--teal-dark); font-weight: 600; }
+  .map-inner span { font-size: 12px; color: var(--gray); display: block; margin-top: 4px; }
+  .map-label { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); background: white; border-radius: 10px; padding: 10px 22px; font-size: 13px; font-weight: 700; color: var(--teal-dark); white-space: nowrap; box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+  .map-directions { position: absolute; top: 16px; right: 16px; background: white; border-radius: 10px; padding: 9px 16px; font-size: 12px; font-weight: 700; color: var(--teal-dark); box-shadow: 0 4px 14px rgba(0,0,0,0.10); display: flex; align-items: center; gap: 6px; }
+
+  /* ===== FOOTER ===== */
+  footer { background: var(--dark); color: rgba(255,255,255,0.75); padding: 60px 0 0; }
+  .footer-grid { max-width: 1200px; margin: 0 auto; padding: 0 28px 44px; display: grid; grid-template-columns: 1.8fr 1fr 1fr; gap: 48px; }
+  .footer-brand p { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.55); margin: 14px 0 22px; }
+  .footer-social { display: flex; gap: 10px; }
+  .fs { width: 38px; height: 38px; border-radius: 9px; background: rgba(255,255,255,0.08); display: flex; align-items: center; justify-content: center; font-size: 16px; transition: var(--t); }
+  .fs:hover { background: var(--teal); }
+  .footer-col h4 { color: white; font-size: 14px; font-family: 'Nunito',sans-serif; font-weight: 800; margin-bottom: 18px; letter-spacing: 0.5px; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 9px; }
+  .footer-col ul li a { font-size: 13px; color: rgba(255,255,255,0.55); transition: var(--t); }
+  .footer-col ul li a:hover { color: #7fffd4; padding-left: 4px; }
+  .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding: 18px 28px; max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: rgba(255,255,255,0.35); flex-wrap: wrap; gap: 8px; }
+  .footer-bottom-wrap { border-top: 1px solid rgba(255,255,255,0.07); }
+
+  /* ===== WHATSAPP FLOAT ===== */
+  .wa-float {
+    position: fixed; bottom: 28px; right: 28px; z-index: 9999;
+    width: 62px; height: 62px; border-radius: 50%; background: #25d366;
+    display: flex; align-items: center; justify-content: center; font-size: 30px;
+    box-shadow: 0 8px 28px rgba(37,211,102,0.5); animation: waUp 3s ease-in-out infinite;
+    transition: var(--t);
+  }
+  .wa-float:hover { transform: scale(1.12); animation: none; box-shadow: 0 12px 36px rgba(37,211,102,0.6); }
+  @keyframes waUp { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+  .wa-pulse {
+    position: absolute; inset: -6px; border-radius: 50%;
+    border: 3px solid #25d366; opacity: 0;
+    animation: waPulse 2.5s ease-out infinite;
+  }
+  @keyframes waPulse { 0%{transform:scale(0.9);opacity:0.7} 100%{transform:scale(1.5);opacity:0} }
+
+  /* ===== CALL FLOAT ===== */
+  .call-float {
+    position: fixed; bottom: 28px; left: 28px; z-index: 9999;
+    background: var(--teal); color: white; border-radius: 50px;
+    padding: 16px 22px; display: flex; align-items: center; gap: 10px;
+    font-weight: 700; font-size: 14px; box-shadow: 0 8px 28px rgba(13,148,136,0.45);
+    transition: var(--t); animation: waUp 3.5s ease-in-out infinite;
+  }
+  .call-float:hover { transform: scale(1.05); animation: none; box-shadow: 0 12px 36px rgba(13,148,136,0.55); }
+
+  /* ===== TOAST ===== */
+  #toast { display: none; position: fixed; bottom: 110px; right: 28px; z-index: 9999; background: var(--teal-dark); color: white; padding: 15px 24px; border-radius: 12px; font-weight: 700; font-size: 15px; box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
+
+  /* ===== ANIMATIONS ===== */
+  .fade-in { opacity: 0; transform: translateY(28px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width: 1024px) {
+    .hero-inner { grid-template-columns: 1fr; padding: 80px 28px 150px; }
+    .about-grid { grid-template-columns: 1fr; }
+    .hours-grid { grid-template-columns: 1fr; }
+    .appt-grid { grid-template-columns: 1fr; }
+    .contact-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .nav-links, .nav-call { display: none; }
+    .hamburger { display: flex; }
+    .section { padding: 64px 0; }
+    .fg-row { grid-template-columns: 1fr; }
+    .hero-ctas { flex-direction: column; align-items: flex-start; }
+    .about-float { display: none; }
+    .topbar-right { display: none; }
+    .footer-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .container { padding: 0 18px; }
+    .footer-grid { padding: 0 18px 40px; }
+    .footer-bottom { padding: 16px 18px; flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Topbar -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>📍 1/5, Senthil Nagar, S.R Complex, Koundampalayam, Coimbatore – 641030</span>
+    <div class="topbar-right">
+      <span>🕐 Morning: 10 AM–1:30 PM &nbsp;|&nbsp; Evening: 5–8:30 PM</span>
+      <a href="tel:9043655279">📞 9043655279</a>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <div class="logo-icon">🦴</div>
+      <div class="logo-text">
+        <strong>Time To Physio</strong>
+        <span>Physiotherapy Center · Coimbatore</span>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a href="tel:9043655279" class="nav-call">📞 9043655279</a>
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMenu()">About Doctor</a>
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#hours" onclick="closeMenu()">Visiting Hours</a>
+    <a href="#testimonials" onclick="closeMenu()">Testimonials</a>
+    <a href="#appointment" onclick="closeMenu()">Book Appointment</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+    <a href="tel:9043655279" style="background:var(--teal);color:white;font-weight:800;margin-top:6px;border-radius:10px;">📞 Call Now: 9043655279</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+
+  <div class="hero-inner">
+    <div class="hero-content fade-in">
+      <div class="hero-badge">Expert Physiotherapy Care · Coimbatore</div>
+      <h1>Your Recovery<br><em>Starts Here.</em></h1>
+      <p class="hero-subtitle">Professional Physiotherapy Care in Coimbatore by Dr. Y. Sumithra PT — Consultant Manipulative Physiotherapist specialising in Dry Needling, KIASTM, and personalised recovery plans. Home visits available.</p>
+      <div class="hero-ctas">
+        <a href="tel:9043655279" class="cta-main">📞 Call Now</a>
+        <a href="https://wa.me/919043655279?text=Hello%2C%20I%20would%20like%20to%20book%20a%20physiotherapy%20appointment." class="cta-wa" target="_blank">💬 WhatsApp Us</a>
+        <a href="#appointment" class="cta-ghost">📅 Book Appointment</a>
+      </div>
+      <div class="hero-features">
+        <div class="hf-item"><span>✓</span> Home Visit Available</div>
+        <div class="hf-item"><span>✓</span> Dry Needling Expert</div>
+        <div class="hf-item"><span>✓</span> KIASTM Practitioner</div>
+      </div>
+    </div>
+    <div class="hero-card fade-in" style="animation-delay:0.15s;">
+      <div class="card-badge">✅ Verified Physiotherapist</div>
+      <div class="doctor-avatar-wrap">👩‍⚕️</div>
+      <h3>Dr. Y. Sumithra PT.</h3>
+      <div class="doc-title">Consultant Manipulative Physiotherapist</div>
+      <div class="doc-spec">Dry Needling & KIASTM Practitioner</div>
+      <div class="card-stats">
+        <div class="card-stat"><strong>8+</strong><span>Years Experience</span></div>
+        <div class="card-stat"><strong>2000+</strong><span>Patients Treated</span></div>
+        <div class="card-stat"><strong>10+</strong><span>Conditions Treated</span></div>
+        <div class="card-stat"><strong>🏠</strong><span>Home Visits</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-wave">
+    <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
+    </svg>
+  </div>
+</section>
+
+<!-- About Doctor -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual fade-in">
+        <div class="doc-photo">
+          <div class="doc-photo-emoji">👩‍⚕️</div>
+          <div class="doc-photo-overlay"></div>
+        </div>
+        <div class="about-float af-top">
+          <div class="af-icon">🏆</div>
+          <strong>Certified</strong>
+          <span>KIASTM Practitioner</span>
+        </div>
+        <div class="about-float af-bottom">
+          <div class="af-icon">🏠</div>
+          <strong>Home Visits</strong>
+          <span>Available on Request</span>
+        </div>
+      </div>
+      <div class="about-content fade-in">
+        <div class="section-eyebrow">About the Doctor</div>
+        <h2 class="section-title">Meet Your Physiotherapy Expert</h2>
+        <div class="name-line">Dr. Y. Sumithra PT.</div>
+        <div class="title-line">Consultant Manipulative Physiotherapist<br>Dry Needling & KIASTM Practitioner · Coimbatore</div>
+        <p>Dr. Y. Sumithra is a highly skilled and compassionate physiotherapist based in Koundampalayam, Coimbatore. With years of hands-on clinical experience, she specialises in manipulative therapy, dry needling, and the innovative KIASTM technique to deliver fast, effective recovery outcomes.</p>
+        <p>Her patient-first approach combines evidence-based clinical methods with personalised care plans — addressing root causes rather than just symptoms. She is dedicated to helping patients in Coimbatore and surrounding areas regain mobility, reduce pain, and restore their quality of life.</p>
+        <div class="cert-grid">
+          <div class="cert-item">
+            <div class="cert-icon">💉</div>
+            <div class="cert-text"><strong>Dry Needling Certified</strong><span>Advanced intramuscular stimulation technique</span></div>
+          </div>
+          <div class="cert-item">
+            <div class="cert-icon">🔧</div>
+            <div class="cert-text"><strong>KIASTM Practitioner</strong><span>Kinetic Instrument Assisted Soft Tissue Mobilisation</span></div>
+          </div>
+          <div class="cert-item">
+            <div class="cert-icon">🤲</div>
+            <div class="cert-text"><strong>Manipulative Physiotherapy</strong><span>Expert in manual therapy techniques</span></div>
+          </div>
+          <div class="cert-item">
+            <div class="cert-icon">🏠</div>
+            <div class="cert-text"><strong>Home Visit Services</strong><span>Treatment at your doorstep on request</span></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px;">
+          <a href="tel:9043655279" class="btn-call">📞 Call Dr. Sumithra</a>
+          <a href="https://wa.me/919043655279" class="btn-wa" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="section section-alt" id="services">
+  <div class="container">
+    <div class="section-hdr center fade-in">
+      <div class="section-eyebrow">Our Treatments</div>
+      <h2 class="section-title">Comprehensive Physiotherapy Services</h2>
+      <p class="section-sub">Targeted, evidence-based treatments for pain relief, mobility restoration, and lasting recovery.</p>
+    </div>
+    <div class="services-grid">
+      <div class="srv-card fade-in">
+        <span class="srv-icon">💉</span>
+        <h3>Dry Needling</h3>
+        <p>Advanced trigger point dry needling to release muscular tension, reduce chronic pain, and restore function rapidly.</p>
+        <span class="srv-tag">Speciality Treatment</span>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">🔧</span>
+        <h3>KIASTM Therapy</h3>
+        <p>Kinetic Instrument Assisted Soft Tissue Mobilisation — breaking scar tissue and adhesions for faster recovery.</p>
+        <span class="srv-tag">Advanced Technique</span>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">🦴</span>
+        <h3>Back Pain Treatment</h3>
+        <p>Targeted therapy for acute and chronic low back pain including disc issues, muscle spasms, and postural corrections.</p>
+        <span class="srv-tag">Most Common</span>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">🧘</span>
+        <h3>Neck Pain Therapy</h3>
+        <p>Cervical pain management with manual therapy, mobilisation, and corrective exercises for lasting relief.</p>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">🦵</span>
+        <h3>Joint Pain Therapy</h3>
+        <p>Knee, hip, shoulder, and ankle joint pain management through mobilisation, strengthening, and soft tissue work.</p>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">🤲</span>
+        <h3>Manipulative Therapy</h3>
+        <p>Expert spinal and peripheral joint manipulation to restore movement, reduce pain, and improve function.</p>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">📋</span>
+        <h3>Personalised Recovery Plans</h3>
+        <p>Custom rehabilitation programmes designed around your specific condition, goals, and lifestyle requirements.</p>
+        <span class="srv-tag">Customised</span>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">🏠</span>
+        <h3>Home Visit Physiotherapy</h3>
+        <p>Bringing expert physiotherapy care to your home — ideal for post-surgical patients, elderly, or those with limited mobility.</p>
+        <span class="srv-tag">Home Service</span>
+      </div>
+      <div class="srv-card fade-in">
+        <span class="srv-icon">⚡</span>
+        <h3>Electrotherapy & Ultrasound</h3>
+        <p>TENS, IFT, ultrasound, and other modalities for pain relief, tissue healing, and neuromuscular re-education.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Visiting Hours -->
+<section class="section" id="hours">
+  <div class="container">
+    <div class="section-hdr fade-in">
+      <div class="section-eyebrow">Clinic Hours</div>
+      <h2 class="section-title">When to Visit Us</h2>
+      <p class="section-sub">Flexible morning and evening slots to fit your schedule. Home visits available on request.</p>
+    </div>
+    <div class="hours-grid">
+      <div class="hours-card fade-in">
+        <h3>🕐 Clinic Visiting Hours</h3>
+        <div class="time-slot">
+          <div class="slot-icon slot-morning">🌅</div>
+          <div class="slot-text">
+            <strong>Morning Session</strong>
+            <span>10:00 AM – 01:30 PM</span>
+          </div>
+        </div>
+        <div class="time-slot">
+          <div class="slot-icon slot-evening">🌆</div>
+          <div class="slot-text">
+            <strong>Evening Session</strong>
+            <span>05:00 PM – 08:30 PM</span>
+          </div>
+        </div>
+        <div class="time-slot">
+          <div class="slot-icon" style="background:var(--teal-light);">📍</div>
+          <div class="slot-text">
+            <strong>Clinic Address</strong>
+            <span>1/5, Senthil Nagar, S.R Complex,<br>Near Kalpana Mahal (Opp),<br>Koundampalayam, Coimbatore – 641030</span>
+          </div>
+        </div>
+        <div class="time-slot">
+          <div class="slot-icon" style="background:#fee2e2;">📞</div>
+          <div class="slot-text">
+            <strong>Phone / WhatsApp</strong>
+            <span><a href="tel:9043655279" style="color:var(--teal);font-weight:700;">9043655279</a></span>
+          </div>
+        </div>
+        <div style="margin-top:24px;display:flex;gap:12px;">
+          <a href="tel:9043655279" class="btn-call" style="flex:1;justify-content:center;">📞 Call Now</a>
+          <a href="#appointment" class="btn-call" style="flex:1;justify-content:center;background:var(--blue);">📅 Book Slot</a>
+        </div>
+      </div>
+      <div class="home-visit-card fade-in">
+        <h3>🏠 Home Visit Service</h3>
+        <p>Can't make it to the clinic? Dr. Sumithra brings expert physiotherapy care directly to your home — especially beneficial for post-operative recovery, elderly patients, and those with mobility challenges.</p>
+        <div class="hv-features">
+          <div class="hv-feat">Post-Surgical Rehabilitation at Home</div>
+          <div class="hv-feat">Elderly & Geriatric Physiotherapy</div>
+          <div class="hv-feat">Stroke Rehabilitation Home Care</div>
+          <div class="hv-feat">Orthopaedic Injury Recovery</div>
+          <div class="hv-feat">Paediatric Physiotherapy Visits</div>
+        </div>
+        <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="https://wa.me/919043655279?text=Hello%2C%20I%20need%20a%20home%20visit%20for%20physiotherapy." class="cta-wa" style="font-size:14px;padding:12px 22px;" target="_blank">💬 Book Home Visit</a>
+          <a href="tel:9043655279" class="cta-main" style="font-size:14px;padding:12px 22px;background:rgba(255,255,255,0.2);color:white;box-shadow:none;">📞 Call Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section section-alt" id="testimonials">
+  <div class="container">
+    <div class="section-hdr center fade-in">
+      <div class="section-eyebrow">Patient Reviews</div>
+      <h2 class="section-title">What Our Patients Say</h2>
+      <p class="section-sub">Real recovery stories from patients treated at Time To Physio Center, Coimbatore.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-in">
+        <span class="testi-badge">Verified Patient</span>
+        <span class="testi-quote">"</span>
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">I had severe lower back pain for months. After just 6 sessions with Dr. Sumithra, I am completely pain-free. Her dry needling technique worked like magic. Highly recommended!</p>
+        <div class="testi-author">
+          <div class="author-ava">👨</div>
+          <div class="author-info"><strong>Karthik Rajan</strong><span>Back Pain Patient · Koundampalayam</span></div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <span class="testi-badge">Home Visit</span>
+        <span class="testi-quote">"</span>
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">After my knee surgery, I couldn't visit the clinic. Dr. Sumithra came home and helped me recover completely. Very professional, caring, and knowledgeable. Truly the best!</p>
+        <div class="testi-author">
+          <div class="author-ava">👩</div>
+          <div class="author-info"><strong>Meena Krishnan</strong><span>Post-Surgical Rehab · RS Puram</span></div>
+        </div>
+      </div>
+      <div class="testi-card fade-in">
+        <span class="testi-badge">Verified Patient</span>
+        <span class="testi-quote">"</span>
+        <div class="stars">★★★★★</div>
+        <p class="testi-text">Neck pain and frozen shoulder had been troubling me for years. The KIASTM treatment Dr. Sumithra gave me completely resolved the issue in just a few weeks. Excellent care!</p>
+        <div class="testi-author">
+          <div class="author-ava">👴</div>
+          <div class="author-info"><strong>Murugesan V.</strong><span>Shoulder Pain Patient · Coimbatore</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Appointment -->
+<section class="section" id="appointment">
+  <div class="container">
+    <div class="appt-grid">
+      <div class="appt-info fade-in">
+        <div class="section-eyebrow">Book Now</div>
+        <h2 class="section-title">Schedule Your Appointment</h2>
+        <p>Ready to start your recovery journey? Fill in the form and Dr. Sumithra's team will confirm your appointment via call or WhatsApp promptly.</p>
+        <div class="appt-perks">
+          <div class="perk"><div class="perk-icon">📅</div><div class="perk-text"><strong>Flexible Slots</strong><span>Morning & Evening sessions available</span></div></div>
+          <div class="perk"><div class="perk-icon">🏠</div><div class="perk-text"><strong>Home Visit Option</strong><span>Request home physiotherapy sessions</span></div></div>
+          <div class="perk"><div class="perk-icon">📱</div><div class="perk-text"><strong>WhatsApp Confirmation</strong><span>Instant booking confirmation on WhatsApp</span></div></div>
+          <div class="perk"><div class="perk-icon">💙</div><div class="perk-text"><strong>Personalised Care</strong><span>Customised treatment plan for your condition</span></div></div>
+        </div>
+      </div>
+      <div class="appt-form fade-in">
+        <h3>📋 Book Your Session</h3>
+        <div class="fg-row">
+          <div class="fg"><label>Full Name *</label><input type="text" placeholder="Your name"></div>
+          <div class="fg"><label>Phone Number *</label><input type="tel" placeholder="+91 XXXXX XXXXX"></div>
+        </div>
+        <div class="fg"><label>Condition / Problem *</label>
+          <select>
+            <option value="">Select your condition</option>
+            <option>Back Pain</option><option>Neck Pain</option><option>Knee / Joint Pain</option>
+            <option>Shoulder Pain</option><option>Dry Needling Treatment</option>
+            <option>KIASTM Therapy</option><option>Post-Surgical Rehabilitation</option>
+            <option>Home Visit Physiotherapy</option><option>Other</option>
+          </select>
+        </div>
+        <div class="fg-row">
+          <div class="fg"><label>Preferred Date *</label><input type="date"></div>
+          <div class="fg"><label>Preferred Time *</label>
+            <select>
+              <option>Morning – 10:00 AM</option><option>Morning – 11:00 AM</option>
+              <option>Morning – 12:00 PM</option><option>Morning – 01:00 PM</option>
+              <option>Evening – 05:00 PM</option><option>Evening – 06:00 PM</option>
+              <option>Evening – 07:00 PM</option><option>Evening – 08:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="fg"><label>Visit Type</label>
+          <select>
+            <option>Clinic Visit – Koundampalayam</option>
+            <option>Home Visit (Additional Charges Apply)</option>
+          </select>
+        </div>
+        <div class="fg"><label>Additional Details</label><textarea placeholder="Describe your pain, duration, or any specific concerns..."></textarea></div>
+        <button class="submit-btn" onclick="bookAppt()">✅ Confirm Appointment</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section section-alt" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info fade-in">
+        <div class="section-eyebrow">Contact Us</div>
+        <h2 class="section-title">Find Us in Koundampalayam</h2>
+        <p>We are conveniently located in Koundampalayam, Coimbatore. Walk in during clinic hours or call ahead to book your slot.</p>
+        <div class="contact-items">
+          <div class="ci">
+            <div class="ci-icon">📍</div>
+            <div class="ci-text"><strong>Clinic Address</strong><span>1/5, Senthil Nagar, S.R Complex,<br>Near Kalpana Mahal (Opp),<br>Koundampalayam, Coimbatore – 641030</span></div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">📞</div>
+            <div class="ci-text"><strong>Phone & WhatsApp</strong><span><a href="tel:9043655279" style="color:var(--teal);font-weight:700;">9043655279</a></span></div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">🕐</div>
+            <div class="ci-text"><strong>Clinic Hours</strong><span>Morning: 10:00 AM – 01:30 PM<br>Evening: 05:00 PM – 08:30 PM</span></div>
+          </div>
+          <div class="ci">
+            <div class="ci-icon">🏠</div>
+            <div class="ci-text"><strong>Home Visits</strong><span>Available on Request – Call to Schedule</span></div>
+          </div>
+        </div>
+        <div class="contact-btns">
+          <a href="tel:9043655279" class="btn-call">📞 Call Now</a>
+          <a href="https://wa.me/919043655279?text=Hello%2C%20I%20would%20like%20to%20book%20a%20physiotherapy%20appointment." class="btn-wa" target="_blank">💬 WhatsApp Us</a>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="map-wrap">
+          <div class="map-inner">
+            <span class="map-pin">📍</span>
+            <p>Time To Physio Center</p>
+            <span>S.R Complex, Koundampalayam, Coimbatore</span>
+          </div>
+          <div class="map-label">📍 Near Kalpana Mahal, Koundampalayam</div>
+          <a href="https://maps.google.com?q=Koundampalayam+Coimbatore+Physio" target="_blank" class="map-directions">🗺️ Get Directions</a>
+        </div>
+        <div style="margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+          <a href="https://maps.google.com?q=Koundampalayam+Coimbatore" target="_blank" class="btn-call" style="justify-content:center;">🗺️ Open in Maps</a>
+          <a href="tel:9043655279" class="btn-wa" style="justify-content:center;">📞 Call for Directions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <div class="logo-icon">🦴</div>
+        <div class="logo-text" style="margin:0;">
+          <strong style="color:white;font-size:18px;">Time To Physio Center</strong>
+          <span style="color:rgba(255,255,255,0.4);">Koundampalayam, Coimbatore</span>
+        </div>
+      </div>
+      <p>Expert physiotherapy care in the heart of Coimbatore. Dr. Y. Sumithra PT brings advanced manipulative therapy, dry needling, and KIASTM to help you recover faster and live pain-free.</p>
+      <div class="footer-social">
+        <a class="fs" href="#">📘</a>
+        <a class="fs" href="#">📸</a>
+        <a class="fs" href="https://wa.me/919043655279" target="_blank">💬</a>
+        <a class="fs" href="tel:9043655279">📞</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Dry Needling</a></li>
+        <li><a href="#">KIASTM Therapy</a></li>
+        <li><a href="#">Back Pain Treatment</a></li>
+        <li><a href="#">Neck Pain Therapy</a></li>
+        <li><a href="#">Joint Pain Therapy</a></li>
+        <li><a href="#">Home Visit Physio</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Doctor</a></li>
+        <li><a href="#services">Treatments</a></li>
+        <li><a href="#hours">Visiting Hours</a></li>
+        <li><a href="#appointment">Book Appointment</a></li>
+        <li><a href="#contact">Contact & Location</a></li>
+        <li><a href="tel:9043655279">Call: 9043655279</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom-wrap">
+    <div class="footer-bottom">
+      <span>© 2024 Time To Physio Center · Dr. Y. Sumithra PT · Coimbatore</span>
+      <span>Koundampalayam · Coimbatore – 641030</span>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/919043655279?text=Hello%2C%20I%20would%20like%20to%20book%20a%20physiotherapy%20appointment." class="wa-float" target="_blank" title="WhatsApp Us">
+  <div class="wa-pulse"></div>💬
+</a>
+
+<!-- Call Float -->
+<a href="tel:9043655279" class="call-float" title="Call Now">📞 9043655279</a>
+
+<!-- Toast -->
+<div id="toast">✅ Appointment request sent! We'll confirm via WhatsApp.</div>
+
+<script>
+  function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+  function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); }
+
+  document.addEventListener('click', function(e) {
+    const m = document.getElementById('mobileMenu');
+    if (m.classList.contains('open') && !m.contains(e.target) && !e.target.closest('.hamburger')) closeMenu();
+  });
+
+  function bookAppt() {
+    const t = document.getElementById('toast');
+    t.style.display = 'block';
+    setTimeout(() => t.style.display = 'none', 4000);
+  }
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        const siblings = Array.from(entry.target.parentNode?.children || []);
+        const idx = siblings.indexOf(entry.target);
+        setTimeout(() => entry.target.classList.add('visible'), idx * 90);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Set min date
+  const di = document.querySelector('input[type="date"]');
+  if (di) di.min = new Date().toISOString().split('T')[0];
+</script>
+</body>
+</html>
